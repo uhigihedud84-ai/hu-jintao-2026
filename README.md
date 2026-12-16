@@ -6,4 +6,4 @@
 
 关键词：胡锦涛；专题图鉴；人物传记；中国现代史；图片资料
 
-[下载 PDF](Hu_Jintao_Topic_Illustrated_Guide_2026.pdf)
+[下载 PDF](图鉴PDF.pdf)
